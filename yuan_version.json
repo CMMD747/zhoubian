@@ -1,16 +1,16 @@
 {
-  "versionCode": 2200,
-  "versionName": "2.2.0",
-  "apkUrl": "https://cmmd747.github.io/zhoubian/apk/yuan_v2.2.0.apk",
+  "versionCode": 2201,
+  "versionName": "2.2.1",
+  "apkUrl": "https://cmmd747.github.io/zhoubian/apk/yuan_v2.2.1.apk",
   "updateLog": "",
   "forceUpdate": false,
-  "updatedAt": "2026-12-28 16:34",
+  "updatedAt": "2026-12-28 16:41",
   "fileSize": "15.6 MB",
-  "sha256": "d2bc406fcada89534b18fe4bd86c39fc24b2a20ce88abe825959881378c50c81",
+  "sha256": "a0ab99e367b1b595bc743b94476c5de867432c41c9eebe694c528b6fb28ee06a",
   "sizeBytes": 16400518,
   "updatePolicy": "normal",
   "minSupportedVersionCode": 2146,
   "effectiveAt": "",
-  "revision": 1,
+  "revision": 2,
   "revoked": false
 }
