@@ -1,1 +1,16 @@
-{"versionCode":2122,"versionName":"2.1.22","apkUrl":"https://cmmd747.github.io/zhoubian/apk/yuan_v2.1.22.apk","updateLog":"","forceUpdate":true,"updatedAt":"2026-12-28 11:43","fileSize":"7.2 MB"}
+{
+  "versionCode": 2200,
+  "versionName": "2.2.0",
+  "apkUrl": "https://cmmd747.github.io/zhoubian/apk/yuan_v2.2.0.apk",
+  "updateLog": "2.2.0：更新器升级（断点续传、暂停、实时网速）、封禁系统升级（临时封禁倒计时）、封禁页可直接更新",
+  "forceUpdate": false,
+  "updatedAt": "2026-12-28 16:34",
+  "fileSize": "15.6 MB",
+  "sha256": "d2bc406fcada89534b18fe4bd86c39fc24b2a20ce88abe825959881378c50c81",
+  "sizeBytes": 16400518,
+  "updatePolicy": "normal",
+  "minSupportedVersionCode": 2146,
+  "effectiveAt": "",
+  "revision": 1,
+  "revoked": false
+}
