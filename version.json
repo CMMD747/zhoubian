@@ -5,14 +5,14 @@
   ],
   "disabled": false,
   "disabledMessage": "应用服务已停止",
-  "appVersion": "2.2.0",
+  "appVersion": "2.2.5",
   "bannedFps": [
     "821f02d53ad697e0f0ee40435c7a86fb9fb824847bcd3e6de3872df45c776ff7",
     "eaa304a44f18c9e94542434ad024125c4e1a066be15deec7f7a80f93c82f25fa",
     "49736944ed1155b3f7ea2db79d173f628b7858be6f8b7e6495d3bfb87dcecd0b",
     "3aa4a8f0f2e60753a777294903cb63064501396564e6a288cf46c554de8775cf"
   ],
-  "apkUrl": "https://cmmd747.github.io/zhoubian/apk/yuan_v2.1.21.apk",
+  "apkUrl": "https://cmmd747.github.io/zhoubian/apk/yuan_v2.2.5.apk",
   "banInfo": {
     "reason": "恶意评价",
     "note": "1",
